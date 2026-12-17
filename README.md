@@ -5,7 +5,8 @@
 ## Serlachius peliprojekti
 Pelillisesty versio [Taavetinsaaresta](https://guides.serlachius.fi/metsapolku)
 
-Ei tällä hetkellä koodia jota näytää koska peli on keskeneräinen.
+Pelin linkki: https://kaendas.github.io/taavetinsaaripeli/
+repo:https://github.com/Kaendas/taavetinsaaripeli
 
 ## Finnish College Jam 9-peli
 
